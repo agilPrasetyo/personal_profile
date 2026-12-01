@@ -121,7 +121,7 @@
 
             const mailSubject = encodeURIComponent(`Portfolio Inquiry (${serviceLabel}) from ${name}`);
             const plainText =
-                `Hello Firdaus Agil Prasetyo,\n\n` +
+                `Hello Agil Prasetyo,\n\n` +
                 `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nService: ${serviceLabel}\n\nMessage:\n${message}`;
             const mailBody = encodeURIComponent(plainText);
             const waBody = encodeURIComponent(plainText);

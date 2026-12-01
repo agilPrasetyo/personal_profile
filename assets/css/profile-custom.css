@@ -38,6 +38,7 @@
 .rs-banner-three .thumb-first {
     height: 90px;
     width: 90px;
+    margin: -18px 14px 0px 14px;
     border-radius: 50%;
     object-fit: cover;
     object-position: top center;
@@ -50,6 +51,7 @@
     .rs-banner-three .thumb-first {
         width: 60px;
         height: 60px;
+        margin: -12px 10px 0px 10px;
     }
 }
 
@@ -57,6 +59,7 @@
     .rs-banner-three .thumb-first {
         width: 45px;
         height: 45px;
+        margin: -8px 8px 0px 8px;
     }
 }
 
