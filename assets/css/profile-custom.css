@@ -180,6 +180,48 @@
     height: 100%;
 }
 
+/* Single-line star rating & equal-height rounded cards on Testimonial */
+.rs-testimonial-one .swiper-slide {
+    height: auto;
+    display: flex;
+}
+
+.rs-testimonial-one .rs-testimonial-wrapper {
+    width: 100%;
+    height: 100%;
+    display: flex;
+}
+
+.rs-testimonial-one .rs-testimonial-item {
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rs-testimonial-one .rs-testimonial-top {
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.rs-testimonial-one .rs-testimonial-title {
+    font-size: 20px;
+    line-height: 1.35;
+}
+
+.rs-testimonial-one .rs-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    line-height: 1;
+    margin-top: 3px;
+}
+
 /* Uniform thumbnail framing on Portfolio & Details pages */
 .rs-portfolio-one .rs-portfolio-thumb img {
     width: 100%;
