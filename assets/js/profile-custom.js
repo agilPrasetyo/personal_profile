@@ -138,130 +138,73 @@
     }
 
     // ------------------------------------------------------------------
-    // 3. Dynamic Portfolio Details (?project=...)
+    // 3. Portfolio Rendering & Details (driven by assets/data/projects.js)
     // ------------------------------------------------------------------
-    const projectMap = {
-        "kka-kediri": {
-            title: "KKA Jawa Pos Radar Kediri",
-            category: "Enterprise Web Platform",
-            client: "Jawa Pos Radar Kediri",
-            date: "2026",
-            stack: "Next.js, Tailwind CSS, PostgreSQL, Prisma",
-            location: "Kediri, East Java",
-            image: "assets/images/portfolio/kka-kediri.png",
-            summary: "Enterprise customer satisfaction survey and partnership data accuracy audit platform engineered for Jawa Pos Radar Kediri, featuring real-time analytics dashboards and bank database integration.",
-            detail: "Designed to handle structured survey collection, automated audit validation, and executive insight reporting. Built with a type-safe PostgreSQL + Prisma data layer and responsive Next.js dashboard interface.",
-            points: [
-                "Real-time survey analytics & partnership audit accuracy tracking",
-                "Integrated bank & institutional database validation",
-                "Role-based access control and exportable management reports"
-            ],
-            liveUrl: "https://bolean.id/projects/kka-kediri",
-            prev: { slug: "kopi-dalam-hati", title: "Kopi Dalam Hati Web" },
-            next: { slug: "iceperience-web", title: "Iceperience Web" }
-        },
-        "iceperience-web": {
-            title: "Iceperience Web",
-            category: "National Brand Activation",
-            client: "Iceperience",
-            date: "2025",
-            stack: "React, Node.js, Cloudflare CDN",
-            location: "Indonesia (National)",
-            image: "assets/images/portfolio/iceperience-web.jpg",
-            summary: "Large-scale interactive web platform built for Iceperience's national music campaign and brand activation, engineered for high concurrency and smooth user registration.",
-            detail: "Optimized with Cloudflare CDN caching, fast asset delivery, and a responsive front-end experience capable of handling sudden traffic spikes during live campaign launches and ticket registrations.",
-            points: [
-                "High-traffic optimization with Cloudflare edge caching",
-                "Interactive campaign microsite & event ticket registration flow",
-                "Responsive mobile-first UI for nationwide audience reach"
-            ],
-            liveUrl: "https://bolean.id/projects/iceperience-web",
-            prev: { slug: "kka-kediri", title: "KKA Radar Kediri" },
-            next: { slug: "lms-hiru-academy", title: "LMS Hiru Academy" }
-        },
-        "lms-hiru-academy": {
-            title: "LMS Hiru Academy",
-            category: "EdTech & E-Learning",
-            client: "Hiru Academy",
-            date: "2025",
-            stack: "Laravel, React, VPS",
-            location: "Indonesia",
-            image: "assets/images/portfolio/lms-hiru-academy.webp",
-            summary: "Full-featured Learning Management System built for Hiru Academy to deliver structured Japanese language courses, student progress tracking, and online assessments.",
-            detail: "Engineered with a Laravel back-end API and interactive React learning modules deployed on a dedicated VPS—supporting course enrollment, lesson sequencing, and instructor dashboards.",
-            points: [
-                "Structured Japanese language curriculum & module progression",
-                "Interactive quizzes, student tracking & instructor management",
-                "Deployed on tuned VPS infrastructure for reliable daily classes"
-            ],
-            liveUrl: "https://bolean.id/projects/lms-hiru-academy",
-            prev: { slug: "iceperience-web", title: "Iceperience Web" },
-            next: { slug: "peanut-detection", title: "Peanut Pest Detection AI" }
-        },
-        "peanut-detection": {
-            title: "Peanut Pest & Disease Detection",
-            category: "AI & Mobile Application",
-            client: "Research & Academic Team",
-            date: "2025",
-            stack: "Flutter, Python, YOLOv8",
-            location: "Malaysia (Int'l Gold Medal)",
-            image: "assets/images/portfolio/peanut-detection.jpg",
-            summary: "Machine-learning mobile application powered by YOLOv8 and Flutter for real-time scanning and diagnosis of peanut leaf pests and diseases — winning an international gold medal in Malaysia.",
-            detail: "Built a custom computer-vision inference pipeline using Python and YOLOv8 connected to a cross-platform Flutter app, empowering farmers and researchers to identify crop leaf diseases rapidly from mobile photos.",
-            points: [
-                "Real-time leaf camera scan powered by YOLOv8 object detection",
-                "Cross-platform Flutter mobile interface with clear diagnostic output",
-                "Awarded International Gold Medal in Malaysia"
-            ],
-            liveUrl: "https://bolean.id/projects/peanut-pest-and-disease-detection-application",
-            prev: { slug: "lms-hiru-academy", title: "LMS Hiru Academy" },
-            next: { slug: "dashboard-keuangan", title: "Financial Dashboard" }
-        },
-        "dashboard-keuangan": {
-            title: "Financial Management Dashboard",
-            category: "SaaS & Analytics",
-            client: "Kopi Dalam Hati Medan",
-            date: "2025",
-            stack: "React, Next.js, Tailwind CSS",
-            location: "Medan, North Sumatra",
-            image: "assets/images/portfolio/dashboard-keuangan.png",
-            summary: "Web-based financial monitoring dashboard for tracking daily revenue, operational expenses, cashflow trends, and exporting formatted Excel & PDF financial reports.",
-            detail: "Built to replace manual spreadsheet bookkeeping with real-time transaction tracking, visual profit/loss summaries, and one-click exportable audit statements.",
-            points: [
-                "Real-time income & expense ledger with category breakdowns",
-                "One-click export to formatted Excel and PDF reports",
-                "Clean Next.js & Tailwind CSS executive interface"
-            ],
-            liveUrl: "https://bolean.id/projects/dashboard-manajemen-keuangan",
-            prev: { slug: "peanut-detection", title: "Peanut Pest Detection AI" },
-            next: { slug: "kopi-dalam-hati", title: "Kopi Dalam Hati Web" }
-        },
-        "kopi-dalam-hati": {
-            title: "Kopi Dalam Hati Web & Booking",
-            category: "Web & Brand Experience",
-            client: "Kopi Dalam Hati Medan",
-            date: "2025",
-            stack: "Astro, Tailwind CSS",
-            location: "Medan, North Sumatra",
-            image: "assets/images/portfolio/kopi-dalam-hati.png",
-            summary: "Ultra-fast company profile website for a specialty coffee shop in Medan featuring an interactive menu catalog, store location guide, and online table reservation.",
-            detail: "Engineered with Astro's zero-JS-by-default architecture for instant mobile page loads, paired with a clean menu showcase and seamless reservation workflow.",
-            points: [
-                "Ultra-fast Lighthouse performance using Astro & Tailwind CSS",
-                "Digital coffee menu catalog & branch location showcase",
-                "Integrated table reservation flow for customers"
-            ],
-            liveUrl: "https://bolean.id/projects/web-kopi-dalam-hati",
-            prev: { slug: "dashboard-keuangan", title: "Financial Dashboard" },
-            next: { slug: "kka-kediri", title: "KKA Radar Kediri" }
-        }
-    };
+    const projects = Array.isArray(window.AGIL_PROJECTS) ? window.AGIL_PROJECTS : [];
 
+    // 3a. Homepage Featured Portfolio Cards (index.html)
+    const homePortfolioGrid = document.getElementById("home-portfolio-grid");
+    if (homePortfolioGrid && projects.length > 0) {
+        const homeItems = projects.filter((p) => p.featuredOnHome).slice(0, 4);
+        const delays = [".3s", ".5s", ".7s", ".9s"];
+        homePortfolioGrid.innerHTML = homeItems.map((p, idx) => `
+            <div class="rs-portfolio-single rs-scale-item wow fadeInUp" data-wow-delay="${delays[idx % delays.length]}" data-wow-duration="1s">
+                <div class="rs-portfolio-bg-thumb" style="background-image: url('${escapeHtml(p.image)}')"></div>
+                <div class="rs-portfolio-content">
+                    <div class="rs-portfolio-info">
+                        <span class="rs-portfolio-tag">${escapeHtml(p.shortTag || p.tag)}</span>
+                        <h5 class="rs-portfolio-title">
+                            <a href="portfolio-details.html?project=${encodeURIComponent(p.slug)}">${escapeHtml(p.shortTitle || p.title)}</a>
+                        </h5>
+                    </div>
+                    <div class="rs-portfolio-btn">
+                        <a href="portfolio-details.html?project=${encodeURIComponent(p.slug)}" class="rs-circle-btn" aria-label="View ${escapeHtml(p.title)} details">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                                <path d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        `).join("");
+    }
+
+    // 3b. Portfolio Page 6-Card Grid (portfolio.html)
+    const portfolioGridList = document.getElementById("portfolio-grid-list");
+    if (portfolioGridList && projects.length > 0) {
+        portfolioGridList.innerHTML = projects.slice(0, 6).map((p) => `
+            <div class="col-xl-6 col-lg-6">
+                <div class="rs-portfolio-wrapper">
+                    <div class="rs-portfolio-inner portfolio-grid glass-effect-yes">
+                        <div class="rs-portfolio-item content-overlay">
+                            <div class="rs-portfolio-thumb">
+                                <a href="portfolio-details.html?project=${encodeURIComponent(p.slug)}">
+                                    <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}">
+                                </a>
+                            </div>
+                            <div class="rs-portfolio-content">
+                                <h5 class="rs-portfolio-title">
+                                    <a href="portfolio-details.html?project=${encodeURIComponent(p.slug)}">${escapeHtml(p.title)}</a>
+                                </h5>
+                                <span class="rs-portfolio-tag">${escapeHtml(p.tag)}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        `).join("");
+    }
+
+    // 3c. Portfolio Details Page (?project=...)
     const projRoot = document.getElementById("portfolio-detail-root");
-    if (projRoot) {
+    if (projRoot && projects.length > 0) {
         const params = new URLSearchParams(window.location.search);
-        const key = (params.get("project") || "kka-kediri").toLowerCase();
-        const p = projectMap[key] || projectMap["kka-kediri"];
+        const key = (params.get("project") || projects[0].slug).toLowerCase();
+        const idx = Math.max(0, projects.findIndex((item) => item.slug.toLowerCase() === key));
+        const p = projects[idx];
+        const prev = projects[(idx - 1 + projects.length) % projects.length];
+        const next = projects[(idx + 1) % projects.length];
+
         const setTxt = (id, val) => { const el = document.getElementById(id); if (el) el.textContent = val; };
         setTxt("proj-bc-title", p.title);
         setTxt("proj-bc-crumb", p.title);
@@ -289,10 +232,10 @@
         const prevBtn = document.getElementById("proj-prev-btn");
         const nextLink = document.getElementById("proj-next-link");
         const nextBtn = document.getElementById("proj-next-btn");
-        if (prevLink) { prevLink.textContent = p.prev.title; prevLink.href = `portfolio-details.html?project=${p.prev.slug}`; }
-        if (prevBtn) prevBtn.href = `portfolio-details.html?project=${p.prev.slug}`;
-        if (nextLink) { nextLink.textContent = p.next.title; nextLink.href = `portfolio-details.html?project=${p.next.slug}`; }
-        if (nextBtn) nextBtn.href = `portfolio-details.html?project=${p.next.slug}`;
+        if (prevLink) { prevLink.textContent = prev.shortTitle || prev.title; prevLink.href = `portfolio-details.html?project=${encodeURIComponent(prev.slug)}`; }
+        if (prevBtn) prevBtn.href = `portfolio-details.html?project=${encodeURIComponent(prev.slug)}`;
+        if (nextLink) { nextLink.textContent = next.shortTitle || next.title; nextLink.href = `portfolio-details.html?project=${encodeURIComponent(next.slug)}`; }
+        if (nextBtn) nextBtn.href = `portfolio-details.html?project=${encodeURIComponent(next.slug)}`;
     }
 
     // ------------------------------------------------------------------
