@@ -1,4 +1,4 @@
-/* Custom styles for Firdaus Agil Prasetyo Personal Profile */
+/* Custom styles for Agil Prasetyo Personal Profile */
 
 .agil-brand-logo {
     display: inline-flex;
@@ -93,8 +93,54 @@
     }
 }
 
-/* Contact form feedback styling */
-#form-messages {
+/* Uniform thumbnail framing on Portfolio & Details pages */
+.rs-portfolio-one .rs-portfolio-thumb img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+@media (max-width: 575px) {
+    .rs-portfolio-one .rs-portfolio-thumb img {
+        height: 250px;
+    }
+}
+
+.rs-portfolio-details-thumb img {
+    width: 100%;
+    max-height: 460px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.rs-portfolio-details-sidebar-thumb img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.rs-services-details-thumb img {
+    width: 100%;
+    max-height: 480px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* Multipage active menu highlight */
+.main-menu ul li a.active {
+    color: var(--rs-theme-primary);
+}
+
+/* Blog category active chip */
+.widget-categories .list ul li a.is-active {
+    color: var(--rs-theme-primary);
+    font-weight: 700;
+}
+
+/* Contact & comment form feedback styling */
+#form-messages,
+.agil-inline-msg {
     margin-top: 16px;
     font-size: 16px;
     font-weight: 500;
@@ -102,14 +148,16 @@
     transition: all 0.25s ease;
 }
 
-#form-messages.success {
+#form-messages.success,
+.agil-inline-msg.success {
     padding: 14px 18px;
     background: rgba(0, 141, 132, 0.12);
     color: #006b64;
     border: 1px solid rgba(0, 141, 132, 0.3);
 }
 
-#form-messages.error {
+#form-messages.error,
+.agil-inline-msg.error {
     padding: 14px 18px;
     background: rgba(255, 113, 64, 0.12);
     color: #c2411c;
