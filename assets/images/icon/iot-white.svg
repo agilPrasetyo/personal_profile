@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Wireless telemetry arcs -->
+  <path d="M17 14C25.3 7.2 38.7 7.2 47 14" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M23 20C28.1 15.8 35.9 15.8 41 20" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round"/>
+  <!-- Microchip pins -->
+  <path d="M25 25V21M32 25V21M39 25V21M25 56V52M32 56V52M39 56V52M16 32H12M16 38H12M16 44H12M52 32H48M52 38H48M52 44H48" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- Microchip body -->
+  <rect x="17" y="26" width="30" height="25" rx="5.5" stroke="#FFFFFF" stroke-width="3.8"/>
+  <!-- Inner core -->
+  <rect x="25" y="33" width="14" height="11" rx="2.5" fill="#FFFFFF"/>
+</svg>

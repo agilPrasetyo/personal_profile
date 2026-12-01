@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Outer wireless arcs -->
+  <path d="M18 14C25.7 7.5 38.3 7.5 46 14" stroke="#5777FF" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M23.5 19.5C28.3 15.5 35.7 15.5 40.5 19.5" stroke="#5777FF" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Microchip pins -->
+  <path d="M25 24V20M32 24V20M39 24V20M25 56V52M32 56V52M39 56V52M16 32H12M16 38H12M16 44H12M52 32H48M52 38H48M52 44H48" stroke="#1E293B" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Microchip body -->
+  <rect x="17" y="25" width="30" height="26" rx="6" fill="#5777FF"/>
+  <!-- Inner core -->
+  <rect x="24" y="32" width="16" height="12" rx="3" fill="#FFFFFF"/>
+  <circle cx="32" cy="38" r="2.8" fill="#5777FF"/>
+</svg>

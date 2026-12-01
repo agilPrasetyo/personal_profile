@@ -93,6 +93,93 @@
     }
 }
 
+/* Symmetrical icon alignment & rounded cards across Home, About, and Services */
+.rs-skill-three .rs-skill-item {
+    border-radius: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rs-skill-three .rs-skill-icon {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rs-skill-three .rs-skill-icon img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    display: block;
+}
+
+.rs-skill-three .rs-skill-title {
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.rs-skill-one .rs-skill-wrapper {
+    height: 100%;
+}
+
+.rs-skill-one .rs-skill-item {
+    border-radius: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 34px 28px;
+    box-shadow: 0 12px 30px rgba(5, 16, 11, 0.04);
+    border: 1px solid rgba(87, 119, 255, 0.08);
+}
+
+.rs-skill-one .rs-skill-top {
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.rs-skill-one .rs-skill-icon {
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rs-skill-one .rs-skill-icon img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+    display: block;
+}
+
+.rs-skill-one .rs-skill-bottom {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.rs-skill-one .rs-skill-description {
+    margin-bottom: 36px;
+}
+
+.rs-services-one .rs-services-item {
+    border-radius: 20px;
+    height: 100%;
+}
+
 /* Uniform thumbnail framing on Portfolio & Details pages */
 .rs-portfolio-one .rs-portfolio-thumb img {
     width: 100%;
