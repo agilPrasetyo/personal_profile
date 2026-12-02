@@ -26,6 +26,44 @@
     font-weight: 800;
 }
 
+.agil-brand-logo .brand-mark-img {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
+}
+
+/* Transparent APNG preloader animation */
+#pre-load .loader .loader-container {
+    width: 140px;
+    height: 140px;
+    border: none;
+    background: transparent;
+}
+
+#pre-load .loader .loader-container:before {
+    display: none;
+}
+
+#pre-load .loader .loader-icon {
+    width: 130px;
+    height: 130px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+}
+
+#pre-load .loader .loader-icon img {
+    animation: none;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    background: transparent;
+}
+
 .agil-brand-logo .brand-dot {
     color: var(--rs-theme-primary);
 }

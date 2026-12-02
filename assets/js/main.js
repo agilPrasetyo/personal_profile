@@ -64,8 +64,8 @@
 
     /* Preloader activation */
     $(window).on('load', function (event) {
-        $("#pre-load").delay(600).fadeOut(500);
-        $(".pre-loader").delay(600).fadeOut(500);
+        $("#pre-load").delay(1100).fadeOut(500);
+        $(".pre-loader").delay(1100).fadeOut(500);
     });
 
     /* footer year */
