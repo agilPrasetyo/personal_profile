@@ -11,6 +11,6 @@ window.AGIL_PROFILE = {
     GITHUB_URL: "https://github.com/YOUR_GITHUB_USERNAME",
     LINKEDIN_URL: "https://linkedin.com/in/YOUR_LINKEDIN_USERNAME",
     EMAIL: "agil40728@gmail.com",
-    AVAILABILITY_BADGE: "Available for Global Remote Roles (Full-Time / Contract)",
+    ENGAGEMENT: "Full-Time / Contract · Remote",
     TIMEZONE: "UTC+7 (Flexible Global Overlap)"
 };
