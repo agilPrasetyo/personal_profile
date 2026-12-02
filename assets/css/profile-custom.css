@@ -1,4 +1,4 @@
-/* Custom styles for Agil Prasetyo Personal Profile */
+/* Custom styles for Agil Prasetyo Software Engineer Portfolio */
 
 .agil-brand-logo {
     display: inline-flex;
@@ -11,28 +11,6 @@
     color: var(--rs-title-primary);
     line-height: 1;
     text-decoration: none;
-}
-
-.agil-brand-logo .brand-mark {
-    width: 34px;
-    height: 34px;
-    border-radius: 10px;
-    background: var(--rs-theme-primary);
-    color: var(--rs-white);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 18px;
-    font-weight: 800;
-}
-
-.agil-brand-logo .brand-mark-img {
-    width: 36px;
-    height: 36px;
-    border-radius: 0;
-    object-fit: contain;
-    display: block;
-    flex-shrink: 0;
 }
 
 .agil-brand-logo .agil-wordmark-svg {
@@ -51,12 +29,11 @@
     height: 54px;
 }
 
-/* Ensure preloader never blocks navigation */
-#pre-load {
-    display: none !important;
+[rs-theme="rs-theme-dark"] .agil-brand-logo {
+    color: var(--rs-white);
 }
 
-/* Smooth zero-lag cross-document page transitions */
+/* Smooth cross-document view transitions */
 @view-transition {
     navigation: auto;
 }
@@ -67,15 +44,139 @@
     animation-timing-function: ease-out;
 }
 
-.agil-brand-logo .brand-dot {
+/* Header actions: subtle icon links + Download CV CTA */
+.agil-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.agil-header-icon-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(5, 16, 11, 0.12);
+    background: var(--rs-white);
+    color: var(--rs-title-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+    text-decoration: none;
+}
+
+.agil-header-icon-link:hover {
+    border-color: var(--rs-theme-primary);
     color: var(--rs-theme-primary);
 }
 
-[rs-theme="rs-theme-dark"] .agil-brand-logo {
+[rs-theme="rs-theme-dark"] .agil-header-icon-link {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.14);
     color: var(--rs-white);
 }
 
-/* Circular framing for Agil's real portrait inside Hero H1 */
+/* Hero availability badge, subheadline, actions, and clean showcase frame */
+.agil-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: #f2f4ff;
+    border: 1px solid rgba(87, 119, 255, 0.22);
+    color: #2b44b8;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.agil-status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #16a34a;
+    flex-shrink: 0;
+}
+
+.agil-hero-subheadline {
+    max-width: 680px;
+    margin: 18px auto 0;
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--rs-text-primary);
+}
+
+.agil-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+    margin-bottom: 44px;
+}
+
+.agil-btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 22px;
+    border-radius: 999px;
+    border: 1px solid rgba(5, 16, 11, 0.14);
+    background: var(--rs-white);
+    color: var(--rs-title-primary);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.agil-btn-secondary:hover {
+    border-color: var(--rs-theme-primary);
+    color: var(--rs-theme-primary);
+}
+
+.agil-showcase-frame {
+    max-width: 980px;
+    margin: 0 auto;
+    border-radius: 20px;
+    border: 1px solid rgba(5, 16, 11, 0.1);
+    background: var(--rs-white);
+    padding: 12px;
+    box-shadow: 0 12px 32px rgba(5, 16, 11, 0.05);
+}
+
+.agil-showcase-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 4px 8px 12px;
+    font-size: 13px;
+    color: var(--rs-text-primary);
+    flex-wrap: wrap;
+}
+
+.agil-showcase-bar strong {
+    color: var(--rs-title-primary);
+    font-weight: 700;
+}
+
+.agil-showcase-frame img {
+    width: 100%;
+    max-height: 490px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 12px;
+    display: block;
+    border: 1px solid rgba(5, 16, 11, 0.06);
+}
+
+/* Circular framing for portrait inside Hero H1 */
 .rs-banner-three .thumb-first {
     height: 90px;
     width: 90px;
@@ -104,69 +205,299 @@
     }
 }
 
-.rs-banner-three .thumb-second {
-    object-fit: cover;
+/* Remote Readiness Strip (4 columns desktop, 2x2 tablet/mobile) */
+.agil-readiness-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
 }
 
-/* Ensure crisp readability on real project screenshots */
-.rs-portfolio-three .rs-portfolio-single::before {
-    background-image: linear-gradient(180deg, rgba(5, 16, 11, 0.08) 40%, rgba(5, 16, 11, 0.88) 100%);
-}
-
-.rs-portfolio-three .rs-portfolio-tag {
-    background: rgba(87, 119, 255, 0.88);
-    padding: 3px 10px;
-    border-radius: 50px;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-/* Balanced 4-column grid for My Works Skills */
-@media (min-width: 992px) {
-    .rs-skill-three .rs-skill-wrapper {
-        grid-template-columns: repeat(4, 1fr);
-    }
-}
-
-@media only screen and (min-width: 576px) and (max-width: 991px) {
-    .rs-skill-three .rs-skill-wrapper {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-/* Symmetrical icon alignment & rounded cards across Home, About, and Services */
-.rs-skill-three .rs-skill-item {
-    border-radius: 20px;
+.agil-readiness-card {
+    background: var(--rs-white);
+    border: 1px solid rgba(87, 119, 255, 0.12);
+    border-radius: 16px;
+    padding: 20px 18px;
     height: 100%;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
 }
 
-.rs-skill-three .rs-skill-icon {
-    width: 64px;
-    height: 64px;
-    margin: 0 auto 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.rs-skill-three .rs-skill-icon img {
-    width: 50px;
-    height: 50px;
-    object-fit: contain;
+.agil-readiness-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--rs-theme-primary);
+    margin-bottom: 6px;
     display: block;
 }
 
-.rs-skill-three .rs-skill-title {
-    min-height: 54px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 24px;
+.agil-readiness-value {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--rs-title-primary);
+    line-height: 1.3;
+    margin-bottom: 4px;
 }
 
+.agil-readiness-note {
+    font-size: 14px;
+    color: var(--rs-text-primary);
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Core Capabilities 4-Card Grid */
+.agil-capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.agil-capability-card {
+    background: var(--rs-white);
+    border: 1px solid rgba(87, 119, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px 28px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: border-color 0.25s ease;
+}
+
+.agil-capability-card:hover {
+    border-color: rgba(87, 119, 255, 0.35);
+}
+
+.agil-capability-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+}
+
+.agil-capability-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #f2f4ff;
+    color: var(--rs-theme-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.agil-capability-title {
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0;
+    color: var(--rs-title-primary);
+}
+
+.agil-capability-desc {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--rs-text-primary);
+    margin-bottom: 18px;
+}
+
+/* Clean pill tags used across Capabilities, Technical Stack & Portfolio */
+.agil-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.agil-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border-radius: 8px;
+    background: #f5f7fc;
+    border: 1px solid rgba(87, 119, 255, 0.14);
+    color: var(--rs-title-primary);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+/* Technical Stack section (4 cards desktop, 2x2 tablet/mobile, no % bars) */
+@media (min-width: 992px) {
+    .rs-skill-three .rs-skill-wrapper {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media only screen and (max-width: 991px) {
+    .rs-skill-three .rs-skill-wrapper {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.rs-skill-three .rs-skill-item {
+    border-radius: 20px;
+    height: 100%;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    text-align: left;
+    background: var(--rs-bg-secondary);
+    border: 1px solid rgba(87, 119, 255, 0.1);
+}
+
+.agil-stack-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid rgba(87, 119, 255, 0.14);
+    color: var(--rs-theme-primary);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+.rs-skill-three .rs-skill-title {
+    font-size: 19px;
+    min-height: auto;
+    margin-bottom: 14px;
+    text-align: left;
+    justify-content: flex-start;
+}
+
+/* Recent Work & Portfolio Mini Case Study Cards */
+.rs-portfolio-three .rs-portfolio-wrapper.agil-home-projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.agil-case-card {
+    background: var(--rs-white);
+    border: 1px solid rgba(87, 119, 255, 0.12);
+    border-radius: 20px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.25s ease;
+}
+
+.agil-case-card:hover {
+    border-color: rgba(87, 119, 255, 0.35);
+}
+
+.agil-case-thumb {
+    display: block;
+    overflow: hidden;
+    background: #f2f4ff;
+    border-bottom: 1px solid rgba(5, 16, 11, 0.06);
+}
+
+.agil-case-thumb img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+.agil-case-card:hover .agil-case-thumb img {
+    transform: scale(1.02);
+}
+
+.agil-case-body {
+    padding: 26px 26px 24px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.agil-case-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 10px;
+}
+
+.agil-case-title a {
+    color: var(--rs-title-primary);
+    text-decoration: none;
+}
+
+.agil-case-title a:hover {
+    color: var(--rs-theme-primary);
+}
+
+.agil-case-summary {
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--rs-text-primary);
+    margin: 12px 0 0;
+}
+
+.agil-case-impact {
+    margin: 12px 0 0;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: #f5f7ff;
+    border: 1px solid rgba(87, 119, 255, 0.14);
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--rs-title-primary);
+}
+
+.agil-case-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 6px;
+}
+
+.agil-card-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 16px;
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.agil-card-btn-primary {
+    background: var(--rs-theme-primary);
+    color: var(--rs-white);
+    border: 1px solid var(--rs-theme-primary);
+}
+
+.agil-card-btn-primary:hover {
+    background: #4263eb;
+    color: var(--rs-white);
+}
+
+.agil-card-btn-outline {
+    background: var(--rs-white);
+    color: var(--rs-title-primary);
+    border: 1px solid rgba(5, 16, 11, 0.14);
+}
+
+.agil-card-btn-outline:hover {
+    border-color: var(--rs-theme-primary);
+    color: var(--rs-theme-primary);
+}
+
+/* About Page Expertise Cards (rounded, no % bars) */
 .rs-skill-one .rs-skill-wrapper {
     height: 100%;
 }
@@ -176,21 +507,21 @@
     height: 100%;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    padding: 34px 28px;
+    justify-content: flex-start;
+    padding: 32px 26px;
     box-shadow: 0 12px 30px rgba(5, 16, 11, 0.04);
     border: 1px solid rgba(87, 119, 255, 0.08);
 }
 
 .rs-skill-one .rs-skill-top {
     gap: 16px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
 .rs-skill-one .rs-skill-icon {
-    width: 58px;
-    height: 58px;
-    min-width: 58px;
+    width: 54px;
+    height: 54px;
+    min-width: 54px;
     flex-shrink: 0;
     border-radius: 50%;
     display: flex;
@@ -199,29 +530,45 @@
 }
 
 .rs-skill-one .rs-skill-icon img {
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
     object-fit: contain;
     display: block;
 }
 
-.rs-skill-one .rs-skill-bottom {
-    flex: 1;
+.rs-skill-one .rs-skill-description {
+    margin-bottom: 16px;
+}
+
+.agil-competency-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    gap: 8px;
 }
 
-.rs-skill-one .rs-skill-description {
-    margin-bottom: 36px;
+.agil-competency-list li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--rs-text-primary);
 }
 
-.rs-services-one .rs-services-item {
-    border-radius: 20px;
-    height: 100%;
+.agil-competency-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--rs-theme-primary);
 }
 
-/* Single-line star rating & equal-height rounded cards on Testimonial */
+/* Testimonial rating alignment & rounded equal cards */
 .rs-testimonial-one .swiper-slide {
     height: auto;
     display: flex;
@@ -263,19 +610,16 @@
     margin-top: 3px;
 }
 
-/* Uniform thumbnail framing on Portfolio & Details pages */
-.rs-portfolio-one .rs-portfolio-thumb img {
-    width: 100%;
-    height: 360px;
-    object-fit: cover;
+/* About Bottom Recruiter CTA actions */
+.agil-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 26px;
 }
 
-@media (max-width: 575px) {
-    .rs-portfolio-one .rs-portfolio-thumb img {
-        height: 250px;
-    }
-}
-
+/* Portfolio Details framing */
 .rs-portfolio-details-thumb img {
     width: 100%;
     max-height: 460px;
@@ -290,11 +634,29 @@
     border-radius: 12px;
 }
 
-.rs-services-details-thumb img {
-    width: 100%;
-    max-height: 480px;
-    object-fit: cover;
-    border-radius: 12px;
+/* Footer secondary quick links */
+.agil-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px 28px;
+    margin-top: 18px;
+    padding: 0;
+    list-style: none;
+}
+
+.agil-footer-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--rs-text-primary);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.agil-footer-links a:hover {
+    color: var(--rs-theme-primary);
 }
 
 /* Multipage active menu highlight */
@@ -302,13 +664,7 @@
     color: var(--rs-theme-primary);
 }
 
-/* Blog category active chip */
-.widget-categories .list ul li a.is-active {
-    color: var(--rs-theme-primary);
-    font-weight: 700;
-}
-
-/* Contact & comment form feedback styling */
+/* Contact form feedback styling */
 #form-messages,
 .agil-inline-msg {
     margin-top: 16px;
@@ -334,52 +690,17 @@
     border: 1px solid rgba(255, 113, 64, 0.3);
 }
 
-/* Detail Modal styling matching template palette */
-.agil-modal .modal-content {
-    border: none;
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 24px 60px rgba(5, 16, 11, 0.16);
+/* Responsive tablet & mobile rules (preserves desktop layout) */
+@media only screen and (max-width: 991px) {
+    .agil-readiness-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rs-portfolio-three .rs-portfolio-wrapper.agil-home-projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
-.agil-modal .modal-header {
-    padding: 24px 28px 16px;
-    border-bottom: 1px solid var(--rs-border-primary);
-}
-
-.agil-modal .modal-body {
-    padding: 24px 28px 28px;
-}
-
-.agil-modal-tag {
-    display: inline-block;
-    padding: 4px 12px;
-    border-radius: 50px;
-    background: var(--rs-bg-primary);
-    color: var(--rs-theme-primary);
-    font-size: 13px;
-    font-weight: 600;
-    margin-bottom: 10px;
-}
-
-.agil-modal-thumb {
-    width: 100%;
-    max-height: 320px;
-    object-fit: cover;
-    border-radius: 14px;
-    margin-bottom: 18px;
-}
-
-.agil-modal-meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    font-size: 14px;
-    color: var(--rs-text-primary);
-    margin-bottom: 14px;
-}
-
-/* Mobile-only layout polish (<= 767px) — keeps desktop untouched */
 @media only screen and (max-width: 767px) {
     .rs-banner-three .rs-banner-title {
         font-size: clamp(20px, 5.7vw, 38px);
@@ -394,26 +715,33 @@
         border-width: 2px;
     }
 
-    .rs-counter-two .rs-counter-wrapper {
+    .agil-hero-subheadline {
+        font-size: 15.5px;
+    }
+
+    .agil-capabilities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rs-portfolio-three .rs-portfolio-wrapper.agil-home-projects {
+        grid-template-columns: 1fr;
+    }
+
+    .agil-readiness-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 20px 12px;
-        justify-content: stretch;
+        gap: 12px;
     }
 
-    .rs-counter-two .rs-counter-content {
-        gap: 10px;
-        align-items: center;
+    .agil-readiness-card {
+        padding: 16px 14px;
     }
 
-    .rs-counter-two .rs-counter-content h2 {
-        font-size: clamp(24px, 6.5vw, 34px);
-        line-height: 1.1;
-        flex-shrink: 0;
+    .agil-readiness-value {
+        font-size: 15px;
     }
 
-    .rs-counter-two .rs-counter-content p {
-        font-size: clamp(12.5px, 3.3vw, 16px);
-        line-height: 1.3;
+    .agil-readiness-note {
+        font-size: 12.5px;
     }
 }
 
@@ -424,33 +752,25 @@
     }
 
     .rs-skill-three .rs-skill-item {
-        padding: 24px 12px 18px;
+        padding: 20px 14px;
         border-radius: 16px;
-    }
-
-    .rs-skill-three .rs-skill-icon {
-        width: 48px;
-        height: 48px;
-        margin: 0 auto 12px;
-    }
-
-    .rs-skill-three .rs-skill-icon img {
-        width: 38px;
-        height: 38px;
     }
 
     .rs-skill-three .rs-skill-title {
         font-size: 16px;
-        line-height: 1.3;
-        min-height: 42px;
-        margin-bottom: 14px;
+        margin-bottom: 10px;
     }
 
-    .rs-skill-three .progress {
-        height: 32px;
+    .agil-pill {
+        font-size: 12px;
+        padding: 4px 8px;
     }
 
-    .rs-skill-three .progress-number {
-        font-size: 13px;
+    .agil-case-thumb img {
+        height: 200px;
+    }
+
+    .agil-case-body {
+        padding: 20px 18px;
     }
 }

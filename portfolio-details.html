@@ -4,8 +4,8 @@
 <head>
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Portfolio Details — Agil Prasetyo | Software Engineer</title>
-    <meta name="description" content="Case study and technical breakdown of software, web, and AI projects built by Agil Prasetyo & Bolean.id.">
+    <title>Case Study | Agil Prasetyo Software Engineer</title>
+    <meta name="description" content="Detailed technical case study covering architecture, implementation, and impact by Agil Prasetyo.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="shortcut icon" type="image/png" href="assets/images/logo/logo_revisi.png">
     <!-- CSS here -->
@@ -34,7 +34,7 @@
                 <div class="rs-header-inner">
                     <div class="rs-header-left">
                         <div class="rs-header-logo">
-                            <a class="agil-brand-logo" href="index.html">
+                            <a class="agil-brand-logo" href="index.html" aria-label="Agil Prasetyo Home">
                                 <svg class="agil-wordmark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 94" fill="none" role="img" aria-label="agil."><path d="M41.2 28.22 A26 26 0 1 0 41.2 71.78 L41.2 57.37 A16 16 0 1 1 41.2 42.63 Z" fill="currentColor"/><rect x="44" y="24" width="10" height="52" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M90 24 A26 26 0 1 0 90 76 A26 26 0 1 0 90 24 Z M90 34 A16 16 0 1 1 90 66 A16 16 0 1 1 90 34 Z" fill="currentColor"/><circle cx="109" cy="21" r="5.2" fill="currentColor"/><path d="M111.39 77.38 A34.75 34.75 0 0 1 68.61 77.38" stroke="currentColor" stroke-width="9.5" stroke-linecap="butt"/><circle cx="132" cy="12" r="5.2" fill="currentColor"/><rect x="127" y="24" width="10" height="52" fill="currentColor"/><rect x="148" y="6" width="10" height="70" fill="currentColor"/><circle cx="172" cy="68.5" r="7.5" fill="#5777FF"/></svg>
                             </a>
                         </div>
@@ -44,24 +44,32 @@
                             <ul class="multipage-menu">
                                 <li><a href="index.html">Home</a></li>
                                 <li><a href="about.html">About</a></li>
-                                <li><a href="services.html">Services</a></li>
+                                <li><a href="index.html#capabilities">Capabilities</a></li>
                                 <li><a class="active" href="portfolio.html">Portfolio</a></li>
                                 <li><a href="contact.html">Contact</a></li>
                             </ul>
                         </nav>
                     </div>
                     <div class="rs-header-right">
-                        <div class="rs-header-btn style-one d-none d-sm-block">
-                            <a class="rs-btn has-color has-icon" href="https://wa.me/6285171236206?text=Hello%20Agil%2C%20I%27d%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener noreferrer">Let's Talk
-                                <span class="icon-box">
-                                    <svg class="icon-first" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-                                        <path d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"></path>
-                                    </svg>
-                                    <svg class="icon-second" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-                                        <path d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"></path>
-                                    </svg>
-                                </span>
+                        <div class="agil-header-actions d-none d-sm-flex">
+                            <a class="agil-header-icon-link" data-profile-link="github" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
                             </a>
+                            <a class="agil-header-icon-link" data-profile-link="linkedin" href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <div class="rs-header-btn style-one">
+                                <a class="rs-btn has-color has-icon" data-profile-link="cv" href="/cv-agil-prasetyo.pdf" target="_blank" rel="noopener noreferrer">Download CV
+                                    <span class="icon-box">
+                                        <svg class="icon-first" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                                            <path d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"></path>
+                                        </svg>
+                                        <svg class="icon-second" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+                                            <path d="M31.71,15.29l-10-10L20.29,6.71,28.59,15H0v2H28.59l-8.29,8.29,1.41,1.41,10-10A1,1,0,0,0,31.71,15.29Z"></path>
+                                        </svg>
+                                    </span>
+                                </a>
+                            </div>
                         </div>
                         <div class="rs-header-hamburger">
                             <div class="sidebar-toggle">
@@ -86,7 +94,7 @@
                 <div class="offcanvas-content">
                     <div class="offcanvas-top d-flex justify-content-between align-items-center mb-25">
                         <div class="offcanvas-logo">
-                            <a class="agil-brand-logo" href="index.html">
+                            <a class="agil-brand-logo" href="index.html" aria-label="Agil Prasetyo Home">
                                 <svg class="agil-wordmark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 94" fill="none" role="img" aria-label="agil."><path d="M41.2 28.22 A26 26 0 1 0 41.2 71.78 L41.2 57.37 A16 16 0 1 1 41.2 42.63 Z" fill="currentColor"/><rect x="44" y="24" width="10" height="52" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M90 24 A26 26 0 1 0 90 76 A26 26 0 1 0 90 24 Z M90 34 A16 16 0 1 1 90 66 A16 16 0 1 1 90 34 Z" fill="currentColor"/><circle cx="109" cy="21" r="5.2" fill="currentColor"/><path d="M111.39 77.38 A34.75 34.75 0 0 1 68.61 77.38" stroke="currentColor" stroke-width="9.5" stroke-linecap="butt"/><circle cx="132" cy="12" r="5.2" fill="currentColor"/><rect x="127" y="24" width="10" height="52" fill="currentColor"/><rect x="148" y="6" width="10" height="70" fill="currentColor"/><circle cx="172" cy="68.5" r="7.5" fill="#5777FF"/></svg>
                             </a>
                         </div>
@@ -102,26 +110,49 @@
                     </div>
                     <div class="offcanvas-about mb-30 d-none d-sm-block">
                         <h4 class="offcanvas-title-meta">Agil Prasetyo</h4>
-                        <p>Software Engineer and Founder of Bolean.id — building scalable web applications, enterprise software, IoT telemetry, and automation systems.</p>
+                        <p>Software Engineer focused on Full-Stack Web Applications, Enterprise ERP/LMS Systems, Workflow Automation, and Real-Time IoT Telemetry.</p>
                     </div>
                     <div class="mobile-menu">
-                        <div class="rs-offcanvas-menu mb-25"><nav></nav></div>
+                        <div class="rs-offcanvas-menu mb-25">
+                            <nav></nav>
+                        </div>
                     </div>
                     <div class="offcanvas-contact mb-30">
-                        <h4 class="offcanvas-title-meta">Contact Info</h4>
+                        <h4 class="offcanvas-title-meta">Remote Details</h4>
                         <ul>
-                            <li class="d-flex align-items-center gap-15"><div class="offcanvas-contact-text"><a href="contact.html">Gresik &amp; Malang, East Java</a></div></li>
-                            <li class="d-flex align-items-center gap-15"><div class="offcanvas-contact-text"><a href="tel:+6285171236206">+62 851-7123-6206</a></div></li>
-                            <li class="d-flex align-items-center gap-15"><div class="offcanvas-contact-text"><a href="mailto:agil40728@gmail.com">agil40728@gmail.com</a></div></li>
+                            <li>
+                                <div class="offcanvas-contact-icon">
+                                    <i class="far fa-clock"></i>
+                                </div>
+                                <div class="offcanvas-contact-text">
+                                    <span>UTC+7 (Flexible Global Overlap)</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="offcanvas-contact-icon">
+                                    <i class="far fa-file-alt"></i>
+                                </div>
+                                <div class="offcanvas-contact-text">
+                                    <a data-profile-link="cv" href="/cv-agil-prasetyo.pdf" target="_blank" rel="noopener noreferrer">Download CV (PDF)</a>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="offcanvas-contact-icon">
+                                    <i class="far fa-envelope"></i>
+                                </div>
+                                <div class="offcanvas-contact-text">
+                                    <a data-profile-link="email" data-profile-email-text href="mailto:agil40728@gmail.com">agil40728@gmail.com</a>
+                                </div>
+                            </li>
                         </ul>
                     </div>
                     <div class="offcanvas-social">
-                        <h4 class="offcanvas-title-meta">Connect &amp; Follow</h4>
+                        <h4 class="offcanvas-title-meta">Profiles</h4>
                         <ul>
-                            <li><a href="https://linkedin.com/in/firdaus-agilprasetyo" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a></li>
-                            <li><a href="https://bolean.id" target="_blank" rel="noopener noreferrer"><i class="fas fa-globe"></i></a></li>
-                            <li><a href="https://wa.me/6285171236206" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a></li>
-                            <li><a href="mailto:agil40728@gmail.com"><i class="fas fa-envelope"></i></a></li>
+                            <li><a data-profile-link="github" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a></li>
+                            <li><a data-profile-link="linkedin" href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a></li>
+                            <li><a data-profile-link="email" href="mailto:agil40728@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a></li>
+                            <li><a data-profile-link="cv" href="/cv-agil-prasetyo.pdf" target="_blank" rel="noopener noreferrer" aria-label="Download CV"><i class="fas fa-file-download"></i></a></li>
                         </ul>
                     </div>
                 </div>
@@ -181,21 +212,21 @@
                                         <div class="swiper-slide">
                                             <div class="rs-portfolio-details-item">
                                                 <div class="rs-portfolio-details-thumb">
-                                                    <img src="assets/images/portfolio/iceperience-web.jpg" alt="Iceperience Web">
+                                                    <img src="assets/images/portfolio/iceperience-web.jpg" alt="Iceperience Web" loading="lazy">
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="swiper-slide">
                                             <div class="rs-portfolio-details-item">
                                                 <div class="rs-portfolio-details-thumb">
-                                                    <img src="assets/images/portfolio/lms-hiru-academy.webp" alt="LMS Hiru Academy">
+                                                    <img src="assets/images/portfolio/lms-hiru-academy.webp" alt="LMS Hiru Academy" loading="lazy">
                                                 </div>
                                             </div>
                                         </div>
                                         <div class="swiper-slide">
                                             <div class="rs-portfolio-details-item">
                                                 <div class="rs-portfolio-details-thumb">
-                                                    <img src="assets/images/portfolio/dashboard-keuangan.png" alt="Financial Dashboard">
+                                                    <img src="assets/images/portfolio/dashboard-keuangan.png" alt="Financial Dashboard" loading="lazy">
                                                 </div>
                                             </div>
                                         </div>
@@ -209,19 +240,21 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="rs-portfolio-details-content wow fadeInUp" data-wow-delay=".3s" data-wow-duration="1s">
+                            <div class="rs-portfolio-details-content wow fadeInUp" data-wow-delay=".2s" data-wow-duration="0.8s">
                                 <h3 class="rs-portfolio-details-title" id="proj-title">KKA Jawa Pos Radar Kediri</h3>
-                                <p class="description" id="proj-summary">Enterprise customer satisfaction survey and partnership data accuracy audit platform engineered for Jawa Pos Radar Kediri, featuring real-time analytics dashboards and bank database integration.</p>
+                                <p class="description" id="proj-summary">Replaced fragmented spreadsheet audits with a Next.js and PostgreSQL web platform featuring structured survey ingestion, automated cross-bank validation, and role-based management dashboards.</p>
+                                <p class="agil-case-impact mb-25"><strong>Impact:</strong> <span id="proj-impact">[Placeholder: e.g., Automated reporting workflows and reduced manual data verification time by 60%]</span></p>
                                 <div class="rs-portfolio-details-feature-list mb-25">
                                     <ul id="proj-points">
-                                        <li>Real-time survey analytics &amp; partnership audit accuracy tracking</li>
-                                        <li>Integrated bank &amp; institutional database validation</li>
+                                        <li>Real-time survey analytics and partnership audit accuracy tracking</li>
+                                        <li>Automated validation workflows integrated with institutional databases</li>
                                         <li>Role-based access control and exportable management reports</li>
                                     </ul>
                                 </div>
-                                <p class="description" id="proj-detail-text">Designed to handle structured survey collection, automated audit validation, and executive insight reporting. Built with a type-safe PostgreSQL + Prisma data layer and responsive Next.js dashboard interface.</p>
-                                <div class="mt-25">
-                                    <a id="proj-live-link" href="https://bolean.id/projects/kka-kediri" target="_blank" rel="noopener noreferrer" class="rs-btn has-color">View Case Study on Bolean.id</a>
+                                <p class="description" id="proj-detail-text">Architected a type-safe relational data layer with Prisma and PostgreSQL paired with an intuitive Next.js reporting interface, enabling teams to track survey responses, validate institutional records, and export audit-ready reports.</p>
+                                <div class="agil-case-actions mt-25">
+                                    <a id="proj-demo-link" href="#demo-placeholder" class="rs-btn has-color">Live Demo</a>
+                                    <a id="proj-repo-link" href="#repo-placeholder" class="agil-btn-secondary"><i class="fab fa-github"></i> GitHub Repository</a>
                                 </div>
                             </div>
                         </div>
@@ -232,13 +265,13 @@
                                 <img id="proj-side-img" src="assets/images/portfolio/kka-kediri.png" alt="Project Sidebar">
                             </div>
                             <div class="rs-portfolio-details-case-information">
-                                <h4 class="rs-portfolio-details-case-title">Case Information</h4>
+                                <h4 class="rs-portfolio-details-case-title">Project Information</h4>
                                 <div class="rs-portfolio-details-case-info-wrapper">
                                     <ul>
-                                        <li>Client <span>:</span> <strong id="proj-client">Jawa Pos Radar Kediri</strong></li>
+                                        <li>Organization <span>:</span> <strong id="proj-client">Jawa Pos Radar Kediri</strong></li>
                                         <li>Year <span>:</span> <strong id="proj-date">2026</strong></li>
                                         <li>Category <span>:</span> <strong id="proj-category">Enterprise Web Platform</strong></li>
-                                        <li>Location <span>:</span> <strong id="proj-location">Kediri, East Java</strong></li>
+                                        <li>Scope <span>:</span> <strong id="proj-location">Remote / Indonesia</strong></li>
                                         <li>Tech Stack <span>:</span> <strong id="proj-stack">Next.js, PostgreSQL, Prisma</strong></li>
                                     </ul>
                                 </div>
@@ -255,7 +288,7 @@
             <div class="container">
                 <div class="row">
                     <div class="col-12">
-                        <div class="rs-postbox-more-navigation wow fadeInUp" data-wow-delay=".3s" data-wow-duration="1s">
+                        <div class="rs-postbox-more-navigation wow fadeInUp" data-wow-delay=".2s" data-wow-duration="0.8s">
                             <div class="rs-postbox-more-left">
                                 <div class="rs-postbox-more-icon">
                                     <a class="rs-circle-btn" id="proj-prev-btn" href="portfolio-details.html?project=kopi-dalam-hati" aria-label="Previous project">
@@ -263,7 +296,7 @@
                                     </a>
                                 </div>
                                 <div class="rs-postbox-more-content">
-                                    <p>Previous Project</p>
+                                    <p>Previous Case Study</p>
                                     <h6><a id="proj-prev-link" href="portfolio-details.html?project=kopi-dalam-hati">Kopi Dalam Hati Web</a></h6>
                                 </div>
                             </div>
@@ -281,7 +314,7 @@
                             </div>
                             <div class="rs-postbox-more-right">
                                 <div class="rs-postbox-more-content">
-                                    <p>Next Project</p>
+                                    <p>Next Case Study</p>
                                     <h6><a id="proj-next-link" href="portfolio-details.html?project=iceperience-web">Iceperience Web</a></h6>
                                 </div>
                                 <div class="rs-postbox-more-icon">
@@ -304,10 +337,10 @@
     <footer class="rs-footer-area rs-footer-one primary-bg">
         <div class="container">
             <div class="row justify-content-center">
-                <div class="col-xl-6">
+                <div class="col-xl-8">
                     <div class="rs-footer-widget footer-1-col-1">
                         <div class="rs-footer-widget-logo text-center">
-                            <a class="agil-brand-logo justify-content-center" href="index.html">
+                            <a class="agil-brand-logo justify-content-center" href="index.html" aria-label="Agil Prasetyo Home">
                                 <svg class="agil-wordmark-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 94" fill="none" role="img" aria-label="agil."><path d="M41.2 28.22 A26 26 0 1 0 41.2 71.78 L41.2 57.37 A16 16 0 1 1 41.2 42.63 Z" fill="currentColor"/><rect x="44" y="24" width="10" height="52" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="M90 24 A26 26 0 1 0 90 76 A26 26 0 1 0 90 24 Z M90 34 A16 16 0 1 1 90 66 A16 16 0 1 1 90 34 Z" fill="currentColor"/><circle cx="109" cy="21" r="5.2" fill="currentColor"/><path d="M111.39 77.38 A34.75 34.75 0 0 1 68.61 77.38" stroke="currentColor" stroke-width="9.5" stroke-linecap="butt"/><circle cx="132" cy="12" r="5.2" fill="currentColor"/><rect x="127" y="24" width="10" height="52" fill="currentColor"/><rect x="148" y="6" width="10" height="70" fill="currentColor"/><circle cx="172" cy="68.5" r="7.5" fill="#5777FF"/></svg>
                             </a>
                         </div>
@@ -316,11 +349,17 @@
                                 <ul class="rs-footer-list">
                                     <li><a href="index.html">Home</a></li>
                                     <li><a href="about.html">About</a></li>
-                                    <li><a href="services.html">Services</a></li>
+                                    <li><a href="index.html#capabilities">Capabilities</a></li>
                                     <li><a href="portfolio.html">Portfolio</a></li>
                                     <li><a href="contact.html">Contact</a></li>
                                 </ul>
                             </div>
+                            <ul class="agil-footer-links">
+                                <li><a data-profile-link="github" href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a></li>
+                                <li><a data-profile-link="linkedin" href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+                                <li><a data-profile-link="email" href="mailto:agil40728@gmail.com"><i class="far fa-envelope"></i> Email</a></li>
+                                <li><a data-profile-link="cv" href="/cv-agil-prasetyo.pdf" target="_blank" rel="noopener noreferrer"><i class="far fa-file-alt"></i> Download CV</a></li>
+                            </ul>
                         </div>
                     </div>
                 </div>
@@ -331,7 +370,7 @@
                 <div class="row justify-content-center">
                     <div class="col-xl-12">
                         <div class="rs-footer-copyright text-center">
-                            <p>© <span id="year"></span> Agil Prasetyo • Founder of <a href="https://bolean.id" target="_blank" rel="noopener noreferrer">Bolean.id</a>. All Rights Reserved.</p>
+                            <p>© <span id="year"></span> Agil Prasetyo. Software Engineer. Available for Remote Opportunities.</p>
                         </div>
                     </div>
                 </div>
@@ -373,6 +412,7 @@
     <script src="assets/js/vendor/purecounter.js"></script>
     <script src="assets/js/vendor/dark-light.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/data/profile.js"></script>
     <script src="assets/data/projects.js"></script>
     <script src="assets/js/profile-custom.js"></script>
 </body>
