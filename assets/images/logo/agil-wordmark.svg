@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 94" fill="none" role="img" aria-label="agil.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 184 94" fill="none" role="img" aria-label="agil.">
   <!-- a (tightly segmented geometric bowl + stem) -->
   <path d="M41.2 28.22 A26 26 0 1 0 41.2 71.78 L41.2 57.37 A16 16 0 1 1 41.2 42.63 Z" fill="currentColor"/>
   <rect x="44" y="24" width="10" height="52" fill="currentColor"/>
@@ -16,5 +16,5 @@
   <rect x="148" y="6" width="10" height="70" fill="currentColor"/>
 
   <!-- accent dot -->
-  <circle cx="169" cy="70.8" r="5.2" fill="#5777FF"/>
+  <circle cx="172" cy="68.5" r="7.5" fill="#5777FF"/>
 </svg>
