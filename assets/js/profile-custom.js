@@ -179,7 +179,7 @@
                         <div class="rs-portfolio-item content-overlay">
                             <div class="rs-portfolio-thumb">
                                 <a href="portfolio-details.html?project=${encodeURIComponent(p.slug)}">
-                                    <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}">
+                                    <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.title)}" loading="lazy">
                                 </a>
                             </div>
                             <div class="rs-portfolio-content">
@@ -295,5 +295,50 @@
         const div = document.createElement("div");
         div.textContent = str;
         return div.innerHTML;
+    }
+
+    // ------------------------------------------------------------------
+    // 5. Instant Navigation Prefetch on Hover & Idle
+    // ------------------------------------------------------------------
+    if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+        const prefetched = new Set();
+        const prefetchPage = (href) => {
+            if (!href || href.startsWith("#") || href.startsWith("javascript:") || href.startsWith("mailto:") || href.startsWith("tel:")) return;
+            let url;
+            try {
+                url = new URL(href, window.location.href);
+            } catch (_) {
+                return;
+            }
+            if (url.origin !== window.location.origin) return;
+            if (url.pathname === window.location.pathname && !url.search) return;
+            if (prefetched.has(url.href)) return;
+
+            prefetched.add(url.href);
+            const link = document.createElement("link");
+            link.rel = "prefetch";
+            link.as = "document";
+            link.href = url.href;
+            document.head.appendChild(link);
+        };
+
+        document.addEventListener("pointerenter", (e) => {
+            const anchor = e.target.closest && e.target.closest("a[href]");
+            if (anchor) prefetchPage(anchor.getAttribute("href"));
+        }, true);
+
+        document.addEventListener("touchstart", (e) => {
+            const anchor = e.target.closest && e.target.closest("a[href]");
+            if (anchor) prefetchPage(anchor.getAttribute("href"));
+        }, { passive: true });
+
+        const warmNav = () => {
+            ["index.html", "about.html", "services.html", "portfolio.html", "contact.html"].forEach(prefetchPage);
+        };
+        if ("requestIdleCallback" in window) {
+            window.requestIdleCallback(warmNav, { timeout: 1500 });
+        } else {
+            window.setTimeout(warmNav, 600);
+        }
     }
 })();

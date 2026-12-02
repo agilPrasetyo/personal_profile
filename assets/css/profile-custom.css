@@ -51,33 +51,20 @@
     height: 54px;
 }
 
-/* Transparent APNG preloader animation */
-#pre-load .loader .loader-container {
-    width: 140px;
-    height: 140px;
-    border: none;
-    background: transparent;
+/* Ensure preloader never blocks navigation */
+#pre-load {
+    display: none !important;
 }
 
-#pre-load .loader .loader-container:before {
-    display: none;
+/* Smooth zero-lag cross-document page transitions */
+@view-transition {
+    navigation: auto;
 }
 
-#pre-load .loader .loader-icon {
-    width: 130px;
-    height: 130px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: transparent;
-}
-
-#pre-load .loader .loader-icon img {
-    animation: none;
-    width: 120px;
-    height: 120px;
-    object-fit: contain;
-    background: transparent;
+::view-transition-old(root),
+::view-transition-new(root) {
+    animation-duration: 180ms;
+    animation-timing-function: ease-out;
 }
 
 .agil-brand-logo .brand-dot {

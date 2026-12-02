@@ -62,11 +62,8 @@
     let rtl_setting = rs_rtl === 'rtl' ? true : false;
 
 
-    /* Preloader activation */
-    $(window).on('load', function (event) {
-        $("#pre-load").delay(1100).fadeOut(500);
-        $(".pre-loader").delay(1100).fadeOut(500);
-    });
+    /* Preloader disabled for instant menu navigation */
+    $("#pre-load, .pre-loader").hide();
 
     /* footer year */
     var yearElement = document.getElementById("year");
