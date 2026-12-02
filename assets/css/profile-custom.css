@@ -35,6 +35,16 @@
     flex-shrink: 0;
 }
 
+.agil-brand-logo .agil-wordmark-svg {
+    height: 32px;
+    width: auto;
+    display: block;
+}
+
+.rs-footer-widget-logo .agil-brand-logo .agil-wordmark-svg {
+    height: 38px;
+}
+
 /* Transparent APNG preloader animation */
 #pre-load .loader .loader-container {
     width: 140px;
