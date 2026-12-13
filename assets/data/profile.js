@@ -8,7 +8,7 @@ window.AGIL_PROFILE = {
     NAME: "Agil Prasetyo",
     ROLE_TITLE: "Software Engineer",
     CV_DOWNLOAD_URL: "/cv-agil-prasetyo.pdf",
-    GITHUB_URL: "https://github.com/YOUR_GITHUB_USERNAME",
+    GITHUB_URL: "https://github.com/agilPrasetyo",
     LINKEDIN_URL: "https://linkedin.com/in/YOUR_LINKEDIN_USERNAME",
     EMAIL: "agil40728@gmail.com",
     ENGAGEMENT: "Full-Time / Contract · Remote",
