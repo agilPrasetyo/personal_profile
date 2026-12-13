@@ -641,6 +641,23 @@
     color: var(--rs-theme-primary);
 }
 
+/* Contact info icons: white foreground inside primary blue circle */
+.rs-contact-one .rs-contact-icon,
+.rs-contact-one .rs-contact-icon span,
+.rs-contact-one .rs-contact-icon i,
+.rs-contact-one .rs-contact-icon svg {
+    color: #ffffff;
+}
+
+.rs-contact-one .rs-contact-icon i {
+    font-size: 23px;
+    line-height: 1;
+}
+
+.rs-contact-one .rs-contact-icon svg path {
+    fill: currentColor;
+}
+
 /* Contact form feedback styling */
 #form-messages,
 .agil-inline-msg {

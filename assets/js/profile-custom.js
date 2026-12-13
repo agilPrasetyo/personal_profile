@@ -188,7 +188,7 @@
             formMessages.innerHTML =
                 `Thank you, <strong>${escapeHtml(name)}</strong>. Ready to send your message: ` +
                 `<a href="mailto:${escapeHtml(recipientEmail)}?subject=${mailSubject}&body=${mailBody}" style="text-decoration:underline;font-weight:700;margin-right:12px;">Open Email Client</a>` +
-                `<a href="${escapeHtml(profile.LINKEDIN_URL)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">Connect on LinkedIn</a>`;
+                `<a href="${escapeHtml(profile.GITHUB_URL)}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:700;">View GitHub</a>`;
 
             contactForm.reset();
         }, true);
